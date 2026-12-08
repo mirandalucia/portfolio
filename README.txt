@@ -1,0 +1,1 @@
+Unzip this file. Upload index.html, style.css, script.js and the entire assets folder to the root of your GitHub repository. Commit changes. Settings > Pages > Deploy from a branch > main > /(root) > Save. Wait for deployment, then refresh. Review the public resume and contact details before publishing. The portrait is in About; 21 concert/event photos are in the gallery.
